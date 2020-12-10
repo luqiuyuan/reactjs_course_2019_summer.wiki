@@ -17,7 +17,7 @@
 ```
 
 validations
-* user (required)
+* credential (required)
     * email (required)
     * password (required)
 
