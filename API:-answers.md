@@ -115,7 +115,8 @@ see view INDEX
     "user_id": 2345,
     "created_at": "2016-05-01T23:00:00.000Z",
     "updated_at": "2016-05-01T23:00:00.000Z",
-    "number_of_likes": 15
+    "number_of_likes": 15,
+    "liked": true
   }
 }
 ```
@@ -132,7 +133,8 @@ see view INDEX
       "user_id": 2345,
       "created_at": "2016-05-01T23:00:00.000Z",
       "updated_at": "2016-05-01T23:00:00.000Z",
-      "number_of_likes": 0
+      "number_of_likes": 0,
+      "liked": false
     }
   ]
 }
